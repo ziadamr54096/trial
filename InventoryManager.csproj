@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>InventoryManager</RootNamespace>
+    <AssemblyName>InventoryManager</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the SQL script is embedded in the program so the database can be created automatically on first start -->
+    <EmbeddedResource Include="Database\InventoryManager.sql" LogicalName="InventoryManager.sql" />
+  </ItemGroup>
+
+</Project>
